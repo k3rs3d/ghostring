@@ -1179,5 +1179,12 @@
     "slug": "zymurgy",
     "url": "https://www.zymurgy.rip/",
 	"owner": "https://neocities.org/site/zymurgy"
+},
+{
+	"name": "HEX Archive",
+	"slug": "hexarchive",
+	"about": "A colourful bilingual personal scrapbook inspired by the chaotic, nostalgic 2000s web.",
+	"url": "https://hexarchive.neocities.org/webrings",
+	"owner": "https://neocities.org/site/hexarchive"
 }
 ]
